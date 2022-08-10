@@ -1,11 +1,8 @@
 
 Test cases
 
- | First Header | Second Header |
- | ------------ | ------------- |
- | Content Cell | Content Cell |
+| **ID** | **Use Case** | test scenario | precondition| test steps | expected result |
+| Content Cell | Content Cell  | Content Cell  | Content Cell | Content Cell  | Content Cell  |
+| Content Cell | Content Cell  | Content Cell  | Content Cell | Content Cell  | Content Cell  |
+| Content Cell | Content Cell  | Content Cell  | Content Cell | Content Cell  | Content Cell  |
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
