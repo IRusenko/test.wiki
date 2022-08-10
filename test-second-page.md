@@ -1,5 +1,4 @@
 ## Test cases for Login and related
-***
 
 ID 1
 Use Case: Login
